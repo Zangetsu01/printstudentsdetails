@@ -1,0 +1,12 @@
+name = input("Enter student name: ")
+usn = input("Enter USN: ")
+course = input("Enter course: ")
+sem = input("Enter semester: ")
+marks = input("Enter marks: ")
+
+print("\n--- Student Details ---")
+print("Name:", name)
+print("USN:", usn)
+print("Course:", course)
+print("Semester:", sem)
+print("Marks:", marks)
